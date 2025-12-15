@@ -15,10 +15,9 @@ function App() {
       username: "ChamroeunDCC",
       title: "MLBB • Franco Gameplay",
       description:
-        "Gameplay videos of MLBB focusing on Franco hooks, tutorials, ranked moments and highlights.",
+        "Gameplay videos of MLBB focusing on Franco hooks, tutorials, funny moments, ranked moments and highlights.",
       color: "#ff3b5c",
-      avatar:
-        "https://p16-sign-sg.tiktokcdn.com/tos-alisg-avt-0068/45b48dd75bdaff66286e8e7182f09a99~tplv-tiktokx-cropcenter:100:100.jpeg?dr=14579&refresh_token=14319fb7&x-expires=1765724400&x-signature=QBiRa9rPsfbdQbdXDHXZltZa%2BUc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=sg1",
+      avatar: "profiles/ChamroeunDCC_profile.jpeg",
       profileUrl: "https://www.tiktok.com/@ChamroeunDCC",
     },
     {
@@ -26,19 +25,17 @@ function App() {
       title: "Guitar Covers",
       description:
         "Guitar covers, relaxing sounds, and aesthetic music content.",
-      color: "#3a3aff",
-      avatar:
-        "https://p19-common-sign-useastred.tiktokcdn-eu.com/tos-useast2a-avt-0068-giso/dcb0ef937c96f43e791cd40622399d40~tplv-tiktokx-cropcenter:100:100.jpeg?dr=14579&refresh_token=0307d025&x-expires=1765724400&x-signature=9GeL%2F8e11ScpeQaxe6%2BNLrsIN3E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=sg1",
+      color: "#fff",
+      avatar: "profiles/DarkC_profile.jpeg",
       profileUrl: "https://www.tiktok.com/@darkc2205",
     },
     {
       username: "ZeroWeber",
-      title: "Frontend Coding Tips",
+      title: "Frontend Coding",
       description:
         "React, frontend techniques, coding tips, developer lifestyle, and helpful tutorials.",
       color: "#00c98d",
-      avatar:
-        "https://p16-sign-sg.tiktokcdn.com/tos-alisg-avt-0068/2b2fe58e4d481a3faaad0e0382bd2378~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=605514f5&x-expires=1765724400&x-signature=MzjQGML6X9acV6TWlP9TCS6udGo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my ",
+      avatar: "profiles/ZeroWeber_profile.png",
       profileUrl: "https://www.tiktok.com/@zero.weber",
     },
   ];
@@ -62,7 +59,7 @@ function App() {
     fontSize: "36px",
     fontWeight: 700,
     marginBottom: "25px",
-    background: "linear-gradient(45deg, #ff3b5c, #3a3aff, #00c98d)",
+    background: "linear-gradient(45deg, #ff3b5c, #fff, #00c98d)",
     WebkitBackgroundClip: "text",
     color: "transparent",
     textAlign: "center",
